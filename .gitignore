@@ -2,3 +2,5 @@
 build
 **/UML_EA.DTD
 **/*.ldb
+_site/
+__pycache__/
